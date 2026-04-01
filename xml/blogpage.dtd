@@ -1,0 +1,9 @@
+<!ELEMENT blog (post+)>
+<!ELEMENT post (title, author, date, content,comments, comment*)>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT author (#PCDATA)>
+<!ELEMENT date (#PCDATA)>
+<!ELEMENT content (#PCDATA)>
+<!ELEMENT comments (comment+)>
+<!ELEMENT comment (author, date, text)>
+<!ELEMENT text (#PCDATA)>
